@@ -1,1 +1,1 @@
-# Welcome to new Techonlogical world
+# Welcome to new Technological world
